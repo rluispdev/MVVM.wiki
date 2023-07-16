@@ -1,3 +1,3 @@
-Esse código foi recreado a partir do vídeo da IrmandadeSwift (Introdução ao MVVM). [Link do Video](https://youtu.be/mS6Tj1I9Gto). Nessa recreação houveram novas implementações: Modelo de Dados, inserção de novas imagens via Assets e criação novos arquivos, além da reutilização do atributo @State. 
+Esse código foi recreado a partir do vídeo da IrmandadeSwift (Introdução ao MVVM). [Link do Video](https://youtu.be/mS6Tj1I9Gto). Nessa recreação houveram novas implementações: Alteração de Dados, inserção de novas imagens via Assets e criação novos arquivos, além da reutilização do atributo @State em novos códigos. 
 ![Simulator Screenshot - iPhone 14 Pro - 2023-07-11 at 19 54 30](https://github.com/rluispdev/MVVM/assets/128305083/7bc2bb46-81aa-49f0-a253-7e99ddab146c)
 ![Simulator Screenshot - iPhone 14 Pro - 2023-07-11 at 19 54 34](https://github.com/rluispdev/MVVM/assets/128305083/fd991765-c723-4b08-9e10-f2dcf199b749)
